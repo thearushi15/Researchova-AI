@@ -1,3 +1,9 @@
+<img width="1900" height="948" alt="image" src="https://github.com/user-attachments/assets/fd162214-bc5e-4271-bacd-48d650cda334" />
+
+
+
+
+
 🔬 Multi-Agent AI Research System
 Automated web research, intelligent content extraction, structured report generation, and AI-powered review.
 A Python application that coordinates specialized AI agents and LangChain pipelines to research a user-provided topic. The system searches the web with Tavily, extracts content from relevant pages using BeautifulSoup, drafts a report with an LLM, and evaluates the report with a critic chain. A Streamlit interface displays each stage and allows users to download the generated report.
